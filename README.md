@@ -21,4 +21,3 @@ Traditional analytical reports often overwhelm non-technical stakeholders with d
 ## 🔗 View Design File
 
 * **Interactive Figma Canvas:** [Open in Figma](https://www.figma.com/design/GP5Dya8YXmxIAy83Hbq4Th/Retail-Forecast-Design?node-id=0-1&t=dVyO1omp19XUM2e9-1)
-* **Source File:** RetailPulse_AI_Design.fig (included in this repository)
